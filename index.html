@@ -3,88 +3,80 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>programador001dat</title>
     <link rel="stylesheet" href="style.css">
-    <title>squareroom.tech</title>
 </head>
 <body>
-    <div class="container-context-bainner">
-        <section title="squareroomtech">
-            <ul>
-                <li><a href="https://programador001dat.github.io/review_protocoloARP" target="_blank">Blog</a></li>
-                <li><a href="https://github.com/programador001dat" target="_blank" title="github">Github</a></li>
-            </ul>
-        </section>
-    </div>
-    <div class="container-context-lorem">
-        <div class="container-context-h1"> 
-            <h1 title="Address Resolution Protocol(ARP)">O que é protocolo ARP(address resolution protocol)</h1>
+    <div class="container-section">
+        <div class="container-a">
+            <a href="#"> regarregar </a>
         </div>
-        <p>
-            Um protocolo <strong>ARP</strong> é um identificador de <strong>MAC</strong>. Este é o protocolo de redes de Ethernet, um
-            dos mais importantes dentro de <strong>redes</strong>. Address Resolution Protocol, tem um papel crucial. ele é
-            respónsavel por converter um endereço classe C em endereço MAC. Um IPv4 contém 32 bits, isso significa que 
-            8 bits é um 1 octéto, o IPv4 contém 4 octéto de 8 bits sendo 32bits. Quando fazemos uma requisição GET há um site, por exemplo
-            o google.com, como o roteador sabe o host que fez a requisição dentro da rede? Simples ele envia um sinal <strong>broadcast</strong> 
-            contendo um ARP para todos os dispositivos, o ARP é <strong>FF:FF:FF:FF:FF:FF</strong> perguntando quem pediu aquele site. Hosts não conseguem conversa atráves do IP apenas.
-            IPs dentro de um LAN podem trocar de IPs, então o ARP é responsável por informar o MAC, um endereço na placa do hardware. cada dispositivos 
-            contém um endereço de fabrica. Assim o dispositivo que fez a solicitação envia um <strong>ARP reply</strong> de volta para o Gateway.
-            contendo seu MAC. exemplo, AD:03:E2:C1:FA:D1.
-        </p>
-        <div class="container-context-lorem-img">
-            <a href="diagram.png" target="_blank">
-                <img src="diagram.png" alt="diagram" title="funcionamento do protocolo arp">
-            </a>
+        <div class="section">
+            <section id="section">
+                <h1>squareroom.tech</h1>
+            </section>
         </div>
-        <p>
-            O ARP cache é um tecnologia que o proprío ARP carrega em Sí. Ele não faz há todo momento essas perguntas. ele guarda
-            em <strong>cache</strong>, após alguns minutos o cache é destruído. Protocolos ARP são pacotes de facíl acesso e trafegam a todo instante na rede. É possivél tecnicas
-            de envenenamento de ARP, o famoso main the middle. Espero que tenha entendido sobre esse protocolo. Muito usado em redes de computadores. 
-            Antes de estudar TCP/UDP começe pelo Address Resolution Protocol.
-        </p>
     </div>
-    <div class="container-context-sidebar">
+
+    <div>
+        <div class="container-h2">
+            <h2> O que é o protocolo ARP(Address Resolution Protocol)</h2>
+        </div>
+        <div class="container-context">
+            <p>
+                Um protocolo <strong>ARP</strong> é um identificador de <strong>MAC.</strong>
+                Este é um protocolo em redes de <strong>Ethernet</strong>, um dos mais
+                importantes dentro da <strong>Network</strong>. O ARP tem um papel crucial,
+                ele é o responsável por converter o endereço <strong>IP</strong> em endereço
+                MAC. Um <strong>IPv4</strong> contém 32bits, isso significa que são 4 Octetos,
+                sendo 8bits de 0s e 1s. Seu roteador não consegui ler um endereço de dispositivo
+                192.168.15.12 na rede. O ARP faz essa conversão de IP para MAC. O MAC é o endereço
+                registrado dentro da placa do dispositivo, fabricante. Assemelha-se a um AD:01:E3:C4:F0:AC
+                <br>
+                Quando fazemos uma requisição hà um site da Ethernet, exemplo o google.com, pense como o roteador sabe quem fez 
+                a requisição, sendo que pode haver mas de 1(Um) dispositivo na rede?
+            </p>
+        </div>
+        <div class="context-img">
+            <img src="/exemple_arp.png" alt="seu navegador não suporta" title="imagem algoritmo de Address Resolution Protocol">
+        </div>
+
+        <div class="container-context">
+            <p id="context-p">
+                Segue o algoritmo acima, um exemplo de como acontece o reconhecimento.
+                Logo, ao devolver seu GET hà você, o seu roteador pergunta para todos os dispositivos na rede
+                utilizando um sinal <strong>broadcast</strong> qual foi o dispositivo atual que pediu o site.
+                E aí que acontece a conversão de IPv4 para MAC. Já sabemos que o nosso roteador não sabe ler 
+                endereços IPv4, sendo que eles podem alterar dentro da nossa rede. Para ter certeza o seu roteador
+                precisa devolver o pedido do cliente(o site google de exemplo) para a pessoa certa(dispositivo) ele faz o ARP. 
+                O roteador pergunta a todos da rede, com sinal broadcast, <strong>enviando um ARP</strong>, sendo uns FF:FF:FF:FF:FF:FF
+                seu dispositivo responde com outro ARP. O <strong>ARP Reply</strong> que seria o endereço gravado na placa do seu dispositivo.
+                AD:01:E3:C4:F0:AC chegando atê aqui, o roteador sabe conversa diretamente com um dispositivo dentro da sua rede LAN.
+                devolvendo corretamentas os pedidos a cada dispositivo.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="container-sidebar">
         <div class="sidebar">
-            <h3 title="github">Nossas ferramentas Dev</h3>
-            <ul>
-                <li><a href="https://github.com/programador001dat/Squareroomtech" target="_blank">NodeJS & Express 5.1 estruturando um mvc conectado ao MySQL</a></li>
-                <li><a href="https://github.com/programador001dat/Python_Sockets" target="_blank">Codigo python3 protocolo TCP com biblioteca Sockets</a></li>
-                <li><a href="https://github.com/programador001dat/Criptografia_CesarPython" target="_blank">Escondendo senhas em algoritmo Cesar</a></li>
-                <li><a href="https://github.com/programador001dat/API-withExpress_Backend" target="_blank">API NojeJS & Express um Array de Javascript Object Notation.</a></li>
-                <li><a href="https://github.com/programador001dat/Python-MySQL" target="_blank">Construindo um script python3 e interagindo com MySQL</a></li>
-                <li><a href="https://github.com/programador001dat/C_monitorHardware" target="_blank">Monitor de hardware em linguagem de baixo nível é C</a></li>
-                <li><a href="https://github.com/programador001dat/AutomatizeSQLite3" target="_blank">Automatizando uma tarefa com script python & SQLite3</a></li>
-            </ul>
-        </div>    
+            <a href="#" target="_blank"> NodeJS & Express 5.1 estruturando um mvc conectado ao MySQL </a>
+            <a href="#" target="_blank"> Codigo python3 protocolo TCP com biblioteca Sockets </a>
+            <a href="#" target="_blank"> API NojeJS & Express um Array de Javascript Object Notation. </a>
+            <a href="#" target="_blank"> Construindo um script python3 e interagindo com MySQL </a>
+        </div>
     </div>
-    <div class="container-context-footer">
-        <footer style="z-index: 1;">
+
+    <div class="container-footer">
+        <footer id="footer">
             <address>
                 <p>
-                    Nosso laborátorio de tecnologia<br>
-                    Desenvolvido para estudo relacionados<br>
-                    há Engenharia de Software. fique avontade<br>
-                    para usar nossas ferramentas.<br>
+                    Nosso labóratorio de tecnologia localhost.<br>
+                    Desenvolvido com objetivo de Trainee<br>
+                    Engenharia de Software.<br>
                 </p>
             </address>
         </footer>
     </div>
-    
 </body>
-
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
